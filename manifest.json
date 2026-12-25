@@ -1,0 +1,42 @@
+{
+ "id": "/sincap-masali/",
+ "name": "Sincap Masalı",
+ "short_name": "Sincap Masalı",
+ "description": "Minicik bir yavrudan ormanın bilgesine: sincap ol, ağaçlara tırman, fındık topla, yuvanı kur.",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#4e9d5c",
+ "theme_color": "#4e9d5c",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "ekran.jpg",
+   "sizes": "824x1720",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Sincap Masalı"
+  }
+ ]
+}
