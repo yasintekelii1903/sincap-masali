@@ -1,5 +1,5 @@
 // Sincap Masalı: internetsiz açılış. İnternet varsa her zaman son sürüm gelir.
-const V='sincap-masali-1eb8da59',F=['./','manifest.json','icon-192.png','icon-512.png'];
+const V='sincap-masali-9076b4cf',F=['./','manifest.json','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))))});
 // aynı adresteki diğer oyunların kayıtlarına dokunmaz
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('sincap-masali-')&&n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
