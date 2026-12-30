@@ -1,0 +1,21 @@
+karsilama 5
+dil true | Squirrel Tale | en-US | 412 | 915 | --g-top: 52px; --g-right: 0px; --g-bottom: 0px; --g-left: 0px;
+kopruler object,object,object
+google com.google.android.apps.nexuslauncher/.NexusLauncherActivity KAPALI
+dil degistir KAPALI
+geri hesabi kapatti KAPALI
+pano KAPALI link KAPALI
+fotograf KAPALI
+odul ekrani com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+kapandi False
+odul KAPALI kalan KAPALI
+gecis ekrani com.google.android.apps.nexuslauncher/.NexusLauncherActivity KAPALI
+kapandi False
+gecis KAPALI sayac KAPALI
+geri sonrasi com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+donus com.tekeligame.sincapmasali/.MainActivity Squirrel Tale
+dil true,Squirrel Tale
+yatay True --g-top: 0px; --g-right: 0px; --g-bottom: 0px; --g-left: 52px;
+surec 7271
+cokme 0
+js hatalari 0
